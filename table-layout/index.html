@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A responsive student information table built with semantic HTML and CSS.">
+    <title>Student Directory | Responsive Layout Practice</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../div-layout/index.html" aria-label="Responsive Layout Practice home">
+        <span class="brand-mark" aria-hidden="true">RL</span>
+        <span>Layout Lab</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../div-layout/index.html">Div layout</a>
+        <a href="index.html" aria-current="page">Table layout</a>
+      </nav>
+    </header>
+
+    <main class="page-content">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">HTML table practice</p>
+        <h1 id="page-title">Student directory</h1>
+        <p class="intro-copy">A clear, at-a-glance view of the learners in our front-end fundamentals course.</p>
+      </section>
+
+      <section class="directory" aria-label="Student records">
+        <div class="directory-heading">
+          <div>
+            <h2>Course roster</h2>
+            <p>Spring learning group <span aria-hidden="true">·</span> 6 students</p>
+          </div>
+          <span class="record-count">Student list</span>
+        </div>
+
+        <!-- The wrapper keeps the table readable on narrow screens without widening the page. -->
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Student roster table. Scroll horizontally to see all columns.">
+          <table>
+            <caption>Student information for the Spring learning group</caption>
+            <thead>
+              <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Name</th>
+                <th scope="col">Email</th>
+                <th scope="col">Course</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="student-id">ST-1042</td>
+                <td class="student-name">Amara Patel</td>
+                <td><a href="mailto:amara.patel@example.com">amara.patel@example.com</a></td>
+                <td>HTML &amp; CSS</td>
+                <td><span class="status status-active">Active</span></td>
+              </tr>
+              <tr>
+                <td class="student-id">ST-1043</td>
+                <td class="student-name">Jordan Lee</td>
+                <td><a href="mailto:jordan.lee@example.com">jordan.lee@example.com</a></td>
+                <td>Responsive Design</td>
+                <td><span class="status status-active">Active</span></td>
+              </tr>
+              <tr>
+                <td class="student-id">ST-1044</td>
+                <td class="student-name">Sofia Garcia</td>
+                <td><a href="mailto:sofia.garcia@example.com">sofia.garcia@example.com</a></td>
+                <td>HTML &amp; CSS</td>
+                <td><span class="status status-pending">Pending</span></td>
+              </tr>
+              <tr>
+                <td class="student-id">ST-1045</td>
+                <td class="student-name">Noah Williams</td>
+                <td><a href="mailto:noah.williams@example.com">noah.williams@example.com</a></td>
+                <td>CSS Layouts</td>
+                <td><span class="status status-active">Active</span></td>
+              </tr>
+              <tr>
+                <td class="student-id">ST-1046</td>
+                <td class="student-name">Mei Chen</td>
+                <td><a href="mailto:mei.chen@example.com">mei.chen@example.com</a></td>
+                <td>Responsive Design</td>
+                <td><span class="status status-complete">Complete</span></td>
+              </tr>
+              <tr>
+                <td class="student-id">ST-1047</td>
+                <td class="student-name">Ethan Brown</td>
+                <td><a href="mailto:ethan.brown@example.com">ethan.brown@example.com</a></td>
+                <td>CSS Layouts</td>
+                <td><span class="status status-active">Active</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="scroll-hint">On a small screen? Scroll the table sideways to see every column.</p>
+      </section>
+
+      <p class="page-note">Tip: use the other page to compare this data-focused table with a layout made from divs.</p>
+    </main>
+
+    <footer class="site-footer">
+      <p>Built for practice <span aria-hidden="true">·</span> Responsive Layout Practice</p>
+    </footer>
+  </body>
+</html>

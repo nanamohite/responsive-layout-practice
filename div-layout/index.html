@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A responsive learning resources page built with HTML, Flexbox, and CSS Grid.">
+    <title>Learn Web Design | Responsive Layout Practice</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Layout Lab home">
+          <span class="brand-mark" aria-hidden="true">RL</span>
+          <span>Layout Lab</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#resources">Resources</a>
+          <a href="#about">About</a>
+          <a class="nav-table-link" href="../table-layout/index.html">Table example</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="about">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Your first steps into the web</p>
+            <h1>Make the web <span>your canvas.</span></h1>
+            <p class="hero-description">Learn the building blocks of the web, one small project at a time. Start with HTML, bring it to life with CSS, and make it work on every screen.</p>
+            <a class="button" href="#resources">Explore the learning path <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-window">
+              <div class="window-dots"><i></i><i></i><i></i></div>
+              <div class="code-line code-line-long"></div>
+              <div class="code-line code-line-short"></div>
+              <div class="code-line code-line-medium"></div>
+              <div class="code-card"></div>
+              <div class="code-line code-line-short"></div>
+              <div class="code-line code-line-medium"></div>
+            </div>
+            <span class="art-spark art-spark-one">✦</span>
+            <span class="art-spark art-spark-two">✳</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="resources section-wrap" id="resources" aria-labelledby="resources-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A path to get you started</p>
+            <h2 id="resources-title">Build your foundation</h2>
+          </div>
+          <p>Three useful skills. One confident beginning.</p>
+        </div>
+
+        <!-- Each article groups one resource card; CSS Grid arranges the cards responsively. -->
+        <div class="card-grid">
+          <article class="resource-card">
+            <div class="card-icon icon-html" aria-hidden="true">&lt;/&gt;</div>
+            <p class="card-number">01 / STRUCTURE</p>
+            <h3>HTML essentials</h3>
+            <p>Give your content meaning with headings, paragraphs, links, and semantic page sections.</p>
+            <a class="card-link" href="https://developer.mozilla.org/en-US/docs/Learn/HTML">Explore HTML <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="resource-card">
+            <div class="card-icon icon-css" aria-hidden="true">✳</div>
+            <p class="card-number">02 / STYLE</p>
+            <h3>CSS foundations</h3>
+            <p>Choose colors, type, and spacing to make a page feel clear, consistent, and inviting.</p>
+            <a class="card-link" href="https://developer.mozilla.org/en-US/docs/Learn/CSS">Explore CSS <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="resource-card">
+            <div class="card-icon icon-layout" aria-hidden="true">▦</div>
+            <p class="card-number">03 / ADAPT</p>
+            <h3>Responsive layouts</h3>
+            <p>Use flexible layouts and media queries so your work feels at home on every screen.</p>
+            <a class="card-link" href="https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Responsive_Design">Explore responsive design <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="practice-banner" aria-labelledby="practice-title">
+        <div class="practice-inner">
+          <div>
+            <p class="eyebrow">Keep exploring</p>
+            <h2 id="practice-title">Curious how tables work?</h2>
+            <p>See how semantic table elements organize real information into readable rows and columns.</p>
+          </div>
+          <a class="button button-light" href="../table-layout/index.html">View the table example <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand footer-brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">RL</span>
+          <span>Layout Lab</span>
+        </a>
+        <p>Made for learners, one layout at a time.</p>
+        <span class="footer-note">Responsive Layout Practice</span>
+      </div>
+    </footer>
+  </body>
+</html>
